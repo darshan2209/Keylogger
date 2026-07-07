@@ -1,0 +1,125 @@
+\documentclass[a4paper,11pt]{article}
+
+% ------------------------------------------------------------------
+% Tailored resume for: C&A -- Working Student, WiFi / Network
+% Fill every [PLACEHOLDER] with your real details before sending.
+% ------------------------------------------------------------------
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1.6cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{array}
+
+% ---- Colours & links ----
+\definecolor{accent}{RGB}{0,71,133}   % C&A-ish navy blue
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
+
+% ---- No page numbers ----
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---- Section styling ----
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-0.6em}\rule{\textwidth}{0.8pt}\vspace{-0.2em}]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+
+% ---- Helpers ----
+\newcommand{\entry}[4]{%
+  \textbf{#1} \hfill \textbf{#2}\\[1pt]%
+  \textit{#3} \hfill \textit{#4}\\[2pt]%
+}
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, topsep=2pt, parsep=0pt}
+
+\begin{document}
+
+% ==================================================================
+% HEADER
+% ==================================================================
+\begin{center}
+  {\LARGE \textbf{Darshan Goswami}}\\[4pt]
+  {\large \color{accent} Working Student -- WiFi \& Network}\\[6pt]
+  \small
+  \href{mailto:darshangoswami22922@gmail.com}{darshangoswami22922@gmail.com} \quad$\vert$\quad
+  [PHONE] \quad$\vert$\quad
+  [CITY, COUNTRY]\\[3pt]
+  \href{https://github.com/darshan2209}{github.com/darshan2209} \quad$\vert$\quad
+  \href{https://linkedin.com/in/[LINKEDIN]}{linkedin.com/in/[LINKEDIN]}
+\end{center}
+
+% ==================================================================
+% PROFILE
+% ==================================================================
+\section{Profile}
+Master's student in Cybersecurity with hands-on experience in wireless (WiFi/WLAN)
+and wired LAN networking, VPN / remote access, and Cisco-based infrastructure.
+Comfortable analysing network topologies, running WiFi surveys and simulations,
+and supporting day-to-day network operations and ticketing. Fluent in English,
+strong with Windows 11 and Microsoft Office. Seeking the C\&A Working Student
+role to help ensure optimal WiFi coverage across the store network.
+
+% ==================================================================
+% TECHNICAL SKILLS
+% ==================================================================
+\section{Technical Skills}
+\begin{tabular}{@{}>{\bfseries}p{4.2cm} p{12cm}@{}}
+Networking        & WiFi / WLAN, wired LAN, VPN, Remote Access, TCP/IP, DHCP, DNS, VLANs, routing \& switching \\[3pt]
+Cisco             & Cisco IOS CLI, Cisco switches \& routers, wireless controllers, Packet Tracer \\[3pt]
+WiFi Planning     & Site surveys, RF coverage analysis, WiFi simulation \& reporting (Ekahau -- [familiar / trained -- edit]) \\[3pt]
+CAD               & AutoCAD -- reading \& analysing floor-plan / construction drawings for RF planning \\[3pt]
+Tools \& OS       & Windows 11, Microsoft Office (Word, Excel, PowerPoint, Outlook), ITSM / ticketing systems \\[3pt]
+Security          & Network security, VPN configuration, endpoint hardening, threat analysis \\[3pt]
+Programming       & Python, Bash [+ any others] \\[3pt]
+Languages         & English (fluent), [German -- level], [native language] \\
+\end{tabular}
+
+% ==================================================================
+% EXPERIENCE
+% ==================================================================
+\section{Experience}
+
+\entry{[Job Title -- e.g. Network / IT Support Intern]}{[Start] -- [End]}{[Company Name], [Location]}{}
+\begin{itemize}
+  \item Supported the network team with daily operations and resolved user tickets across WiFi, wired LAN, and remote-access issues.
+  \item Assisted in troubleshooting connectivity problems on Cisco switches, access points, and VPN / remote-access clients.
+  \item {}[Ran / assisted with WiFi coverage checks and documented results for the team -- edit to match what you actually did.]
+  \item Documented configurations and produced reports for stakeholders using Microsoft Office.
+\end{itemize}
+
+\vspace{4pt}
+\entry{[Lab / Project Role -- e.g. Networking Lab Assistant]}{[Start] -- [End]}{[University / Lab Name], [Location]}{}
+\begin{itemize}
+  \item Configured and tested LAN topologies, VLANs, and VPN tunnels in a Cisco lab environment.
+  \item {}[Add a concrete result -- e.g. ``Built and validated a segmented WiFi/LAN test network for X users.'']
+\end{itemize}
+
+% ==================================================================
+% PROJECTS
+% ==================================================================
+\section{Projects}
+\textbf{Python Keylogger} \hfill \href{https://github.com/darshan2209/keylogger}{github.com/darshan2209/keylogger}\\
+\begin{itemize}
+  \item Built a Python keyboard-event monitor (\texttt{pynput}) for an educational study of endpoint security and input-capture techniques.
+\end{itemize}
+% Add 1--2 more relevant projects here (e.g. a home-lab WiFi/VLAN setup, a network scan tool).
+
+% ==================================================================
+% EDUCATION
+% ==================================================================
+\section{Education}
+\entry{Master of Science -- Cybersecurity}{[Start] -- [Expected Grad]}{[University Name], [Location]}{}
+\vspace{2pt}
+\entry{Bachelor's Degree -- [Computer Science / IT]}{[Start] -- [End]}{Swarnim Startup and Innovation University, [Location]}{}
+
+% ==================================================================
+% CERTIFICATIONS (optional -- delete if none)
+% ==================================================================
+\section{Certifications \& Coursework}
+\begin{itemize}
+  \item {}[Cisco CCNA / Networking Essentials -- add if you have it, otherwise list relevant coursework]
+  \item Relevant coursework: Computer Networks, Network Security, [others].
+\end{itemize}
+
+\end{document}
